@@ -1,0 +1,8 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_student_user,student user,model_school_student,school_management.group_school_user,1,0,0,0
+access_teacher_user,teacher user,model_school_teacher,school_management.group_school_user,1,0,0,0
+access_classroom_user,classroom user,model_school_classroom,school_management.group_school_user,1,0,0,0
+access_student_manager,student manager,model_school_student,school_management.group_school_manager,1,1,1,1
+access_teacher_manager,teacher manager,model_school_teacher,school_management.group_school_manager,1,1,1,1
+access_classroom_manager,classroom manager,model_school_classroom,school_management.group_school_manager,1,1,1,1
+access_school_ai_assistant_user,school ai assistant user,model_school_ai_assistant,school_management.group_school_user,1,1,1,0

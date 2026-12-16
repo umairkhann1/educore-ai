@@ -1,0 +1,92 @@
+model,question_id,question,expected_tool,selected_tools,tool_selection_correct,tool_outputs,answer,database_evidence_correct,response_time_seconds,status
+Gemini,1,How many students are currently registered?,student_count_tool,student_count_tool,True,Total registered students: 15,There are currently 15 students registered in EduCore.,True,2.62,Success
+Gemini,2,Who teaches Maths?,search_teachers_tool,search_teachers_tool,True,"Name: Ahmed, Employee ID: T001, Subject: Maths",Ahmed teaches Maths (Employee ID: T001).,True,2.15,Success
+Gemini,3,Find the student named Abdullah.,search_students_tool,search_students_tool,True,"Name: Abdullah, Roll Number: 7, Classroom: Grade 7-A, Fee Status: paid, Attendance: absent","Here are the details for the student named Abdullah:
+
+* **Name:** Abdullah
+* **Roll Number:** 7
+* **Classroom:** Grade 7-A
+* **Fee Status:** Paid
+* **Attendance:** Absent",True,2.25,Success
+Gemini,4,Show me the Grade 6 classrooms.,search_classrooms_tool,search_classrooms_tool,True,"Classroom: Grade 5-A, Code: C002, Grade: 6, Teacher: Sara, Students: 3, Capacity: 30
+Classroom: Grade 6-A, Code: C002, Grade: 6, Teacher: Ahmed, Students: 7, Capacity: 30","Here are the Grade 6 classrooms found in EduCore:
+
+* **Classroom:** Grade 5-A
+  * **Code:** C002
+  * **Grade:** 6
+  * **Teacher:** Sara
+  * **Students:** 3
+  * **Capacity:** 30
+
+* **Classroom:** Grade 6-A
+  * **Code:** C002
+  * **Grade:** 6
+  * **Teacher:** Ahmed
+  * **Students:** 7
+  * **Capacity:** 30",True,3.07,Success
+Gemini,5,How many students have unpaid fees?,school_analytics_tool,school_analytics_tool,True,"Total students: 15
+Fees paid: 7
+Fees unpaid: 3
+Fees partially paid: 5
+Present: 12
+Absent: 2
+Late: 1","Based on the school analytics, there are **3** students with unpaid fees.",True,2.25,Success
+Gemini,6,Give me the attendance breakdown.,school_analytics_tool,school_analytics_tool,True,"Total students: 15
+Fees paid: 7
+Fees unpaid: 3
+Fees partially paid: 5
+Present: 12
+Absent: 2
+Late: 1","Here is the school-wide attendance breakdown:
+
+* **Present:** 12 students
+* **Absent:** 2 students
+* **Late:** 1 student",True,2.25,Success
+GPT-4o,1,How many students are currently registered?,student_count_tool,student_count_tool,True,Total registered students: 15,There are currently 15 students registered in EduCore.,True,4.09,Success
+GPT-4o,2,Who teaches Maths?,search_teachers_tool,search_teachers_tool,True,"Name: Ahmed, Employee ID: T001, Subject: Maths","The teacher who teaches Maths is Ahmed, with Employee ID T001.",True,2.87,Success
+GPT-4o,3,Find the student named Abdullah.,search_students_tool,search_students_tool,True,"Name: Abdullah, Roll Number: 7, Classroom: Grade 7-A, Fee Status: paid, Attendance: absent","Here is the information for the student named Abdullah:
+
+- **Name:** Abdullah
+- **Roll Number:** 7
+- **Classroom:** Grade 7-A
+- **Fee Status:** Paid
+- **Attendance:** Absent",True,3.23,Success
+GPT-4o,4,Show me the Grade 6 classrooms.,search_classrooms_tool,search_classrooms_tool,True,"Classroom: Grade 5-A, Code: C002, Grade: 6, Teacher: Sara, Students: 3, Capacity: 30
+Classroom: Grade 6-A, Code: C002, Grade: 6, Teacher: Ahmed, Students: 7, Capacity: 30","Here are the Grade 6 classrooms:
+
+1. **Classroom: Grade 5-A**
+   - Code: C002
+   - Teacher: Sara
+   - Students: 3
+   - Capacity: 30
+
+2. **Classroom: Grade 6-A**
+   - Code: C002
+   - Teacher: Ahmed
+   - Students: 7
+   - Capacity: 30",True,3.33,Success
+GPT-4o,5,How many students have unpaid fees?,school_analytics_tool,school_analytics_tool,True,"Total students: 15
+Fees paid: 7
+Fees unpaid: 3
+Fees partially paid: 5
+Present: 12
+Absent: 2
+Late: 1",There are 3 students with unpaid fees.,True,2.97,Success
+GPT-4o,6,Give me the attendance breakdown.,school_analytics_tool,school_analytics_tool,True,"Total students: 15
+Fees paid: 7
+Fees unpaid: 3
+Fees partially paid: 5
+Present: 12
+Absent: 2
+Late: 1","Here is the attendance breakdown:
+
+- Total Students: 15
+- Present: 12
+- Absent: 2
+- Late: 1
+
+Additionally, regarding fee payments:
+
+- Fees Paid: 7 students
+- Fees Unpaid: 3 students
+- Fees Partially Paid: 5 students",True,2.77,Success
